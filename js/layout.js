@@ -12,12 +12,6 @@
     ['parents.html', 'parents', 'nav.parents', 'For Parents'],
     ['join.html', 'join', 'nav.join', 'Join Us']
   ];
-  const team = [
-    ['brand.html', 'brand', 'nav.brand', 'Brand Kit'],
-    ['studio.html', 'studio', 'nav.studio', 'Social Studio'],
-    ['business.html', 'business', 'nav.business', 'Business Model'],
-    ['launch.html', 'launch', 'nav.launch', 'Launch Plan']
-  ];
 
   const header = `
   <a class="skip" href="#main" data-i18n="a11y.skip">Skip to content</a>
@@ -52,10 +46,6 @@
         <div>
           <h4 data-i18n="footer.explore">Explore</h4>
           <ul>${nav.map(n => `<li><a href="${n[0]}" data-i18n="${n[2]}">${n[3]}</a></li>`).join('')}</ul>
-        </div>
-        <div>
-          <h4 data-i18n="footer.team">Team tools</h4>
-          <ul>${team.map(n => `<li><a href="${n[0]}" data-i18n="${n[2]}">${n[3]}</a></li>`).join('')}</ul>
         </div>
         <div>
           <h4 data-i18n="footer.contact">Contact</h4>

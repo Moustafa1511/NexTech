@@ -15,7 +15,7 @@ Open it through a server (not `file://`) so the Social Studio can export PNGs.
 |---|---|---|
 | `index.html` | Public | Hero (official artwork), promise, programs, parent strip |
 | `programs.html` | Public | Four-week course plan for ages 12–15 and future program concepts |
-| `community.html` | Public | Agyal community, including NexTech Juniors and NexTech Teens |
+| `community.html` | Public | AJYAL community, including NexTech Juniors and NexTech Teens |
 | `parents.html` | Public | Safeguarding, practical course outcomes, FAQ |
 | `join.html` | Public | 1,200 EGP fee, application form for ages 12–15 and school enquiries, and contact channels |
 | `enroll.html` | Redirect | Legacy application link that opens the form on Join Us |
