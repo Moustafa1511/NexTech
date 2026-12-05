@@ -1,3 +1,21 @@
+# NexTech Academy brand guide
+
+## Using the identity on the current site
+
+**AJYAL (أجيال)** is the wider learning community. Use AJYAL for community initiatives such as رجال الفجر (Men of the Dawn), life skills and religious learning. Use **NexTech Academy** for technology education and its **NexTech Juniors** and **NexTech Teens** programs. Direct families asking about the first course to the ages 12–15 offer in [Programs](../programs.html). The broader program descriptions do not establish separate enrolment dates.
+
+| Reader | What they need to know | Example to show |
+|---|---|---|
+| Learner | What they will make and how much experience they need | A beginner changes how a prototype responds, tests it and explains the result. |
+| Parent or guardian | What the student will learn, how AI is supervised and what attendance involves | A student compares AI answers and checks a claim. The family can review the laptop requirement, fee and session length before applying. |
+| School or organisation | How to discuss a group or partnership | Use the school enquiry option on Join Us and give an adult point of contact. |
+
+Keep the English tagline **The Next Generation of Intelligence.** including its final period in both languages. Use Plus Jakarta Sans for Latin text and Cairo for Arabic. Write public Arabic in accessible Egyptian Arabic, with RTL layout. Use the academy wordmark for course materials and the Arabic AJYAL logo for community identity. The [Brand Kit](../brand.html) and [Social Studio](../studio.html) provide the working assets and export sizes.
+
+## Original strategy and discovery brief
+
+The following brief records the original creative direction and discovery questions. The current site overview above and the dated launch strategy record subsequent decisions.
+
 Act as my dedicated **Chief Marketing Officer (CMO), Senior Growth Strategist, Brand Consultant, Social Media Director, Educational Business Advisor, and Launch Project Manager**.
 
 You are working exclusively on **NexTech Academy**, a new educational academy in Egypt focused on teaching Artificial Intelligence, programming, and practical technology skills to children and teenagers.
@@ -153,43 +171,7 @@ If they are not available, use the specifications above and clearly identify any
 
 # 4. BRAND ARCHITECTURE
 
-Use one master brand with potential educational programs underneath it.
-
-**NexTech Academy**
-
-Proposed program structure:
-
-**NexTech Juniors**
-
-- Younger learners
-- Introductory AI and programming
-- Discovery, creativity, and interactive learning
-
-**NexTech Teens**
-
-- Older learners
-- Practical AI tools, programming, and independent projects
-
-**NexTech Labs**
-
-- Workshops
-- Projects
-- Challenges
-- Hands-on experimentation
-
-**NexTech Community**
-
-- Student engagement
-- Educational challenges
-- Events
-- Parent communication
-
-These are provisional program categories, not confirmed products.
-
-During discovery, help me decide whether to launch multiple programs immediately or focus on one flagship course.
-
-Do not assume the academy has already finalized its age groups, course durations, fees, schedules, instructors, delivery format, or capacity.
-
+The current site places NexTech Academy within AJYAL. Juniors and Teens describe two learning paths. NexTech Labs was proposed for workshops, projects and challenges in the original brief. It has no separate offer on the current site. The early working name “NexTech Community” referred to engagement and events. Current public materials use AJYAL for the wider community.
 ---
 
 # 5. LAUNCH TIMELINE
