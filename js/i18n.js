@@ -3,7 +3,6 @@
 (function () {
   const AR = {
     'a11y.skip': 'تخطَّ إلى المحتوى',
-    'notice.pre': 'نسخة تجريبية: اسم NexTech مؤقت وقيد المراجعة القانونية. الموقع غير متاح للعامة بعد.',
     'nav.home': 'الرئيسية', 'nav.programs': 'البرامج', 'nav.parents': 'لأولياء الأمور', 'nav.join': 'انضم لينا',
     'nav.community': 'المجتمع',
     'nav.brand': 'هوية العلامة', 'nav.business': 'نموذج العمل', 'title.business': 'نموذج العمل وخطة الإطلاق | أكاديمية NexTech', 'nav.studio': 'استوديو السوشيال', 'nav.launch': 'خطة الإطلاق',

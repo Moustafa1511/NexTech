@@ -18,11 +18,16 @@
 <main id="main">
 
   <div class="hero-diffusion">
+    <span class="hero-spot" aria-hidden="true"></span>
     <div class="hero-cubes" aria-hidden="true">
-      <span class="lit-cube"></span><span class="lit-cube"></span>
-      <span class="lit-cube"></span><span class="lit-cube"></span>
-      <span class="lit-cube"></span><span class="lit-cube"></span>
-      <span class="lit-cube"></span><span class="lit-cube"></span>
+      <div class="cube-layer cube-layer-far">
+        <span class="lit-cube c2"></span><span class="lit-cube c3"></span>
+        <span class="lit-cube c5"></span><span class="lit-cube c7"></span>
+      </div>
+      <div class="cube-layer cube-layer-near">
+        <span class="lit-cube c1"></span><span class="lit-cube c4"></span>
+        <span class="lit-cube c6"></span><span class="lit-cube c8"></span>
+      </div>
     </div>
   <section class="hero-banner">
     <div class="container">
@@ -142,5 +147,6 @@
 <script src="js/config.js"></script>
 <script src="js/layout.js"></script>
 <script src="js/i18n.js"></script>
+<script src="js/hero.js" defer></script>
 </body>
 </html>

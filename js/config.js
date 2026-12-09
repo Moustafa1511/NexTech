@@ -1,7 +1,7 @@
 /* Single place to edit business settings. No build step needed. */
 window.NEXTECH = {
   // LAUNCH GATE (brand manual p.24): keep true until trademark/domain/legal clearance is complete.
-  // While true: a "preview" banner shows on every page and pages carry noindex.
+  // While true: pages carry noindex (search engines are told to skip the site). The visible "preview" banner has been removed.
   preLaunch: true,
 
   // Where waitlist/enquiry forms go. Options:

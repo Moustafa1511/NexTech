@@ -1,4 +1,4 @@
-/* Injects the shared header, footer and pre-launch notice. English is the source text; Arabic lives in i18n.js */
+/* Injects the shared header and footer. English is the source text; Arabic lives in i18n.js */
 (function () {
   const cfg = window.NEXTECH || {};
   const page = document.body.dataset.page || '';
@@ -15,7 +15,6 @@
 
   const header = `
   <a class="skip" href="#main" data-i18n="a11y.skip">Skip to content</a>
-  ${cfg.preLaunch ? `<div class="notice print-hide" role="note" data-i18n="notice.pre">Preview site: the NexTech name is provisional and pending legal clearance. Not yet open to the public.</div>` : ''}
   <header class="site-header print-hide">
     <div class="container header-in">
       <a href="index.html" class="on-dark" aria-label="NexTech Academy home" style="text-decoration:none">${logo('on-dark')}</a>
