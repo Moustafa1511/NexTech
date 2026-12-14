@@ -55,16 +55,11 @@
           </ul>
         </div>
       </div>
-      <div class="footer-bottom">
-        <span>© <span id="yr"></span> NexTech Academy · <span data-i18n="footer.prov">Provisional brand, pending trademark clearance.</span></span>
-        <span data-i18n="footer.safe">AI supports learning, it never replaces thinking.</span>
-      </div>
     </div>
   </footer>`;
 
   document.body.insertAdjacentHTML('afterbegin', header);
   document.body.insertAdjacentHTML('beforeend', footer);
-  document.getElementById('yr').textContent = new Date().getFullYear();
 
   const btn = document.getElementById('menu-btn'), navEl = document.getElementById('nav');
   btn.addEventListener('click', () => {

@@ -8,7 +8,7 @@ window.NEXTECH = {
   //  1) Set formEndpoint to a Formspree / Getform / Netlify-compatible URL (POST, JSON) -> submits in-page.
   //  2) Leave it empty -> the form opens the visitor's email app addressed to contactEmail.
   formEndpoint: '',
-  contactEmail: 'hello@example.com',   // TODO: replace with the real academy mailbox once the domain is confirmed
+  contactEmail: 'nextech1245@gmail.com',   // public academy mailbox (footer link and mailto fallback for the application form)
 
   // Public academy social profiles. Leave unused channels empty.
   social: {

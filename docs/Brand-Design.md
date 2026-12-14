@@ -2,7 +2,7 @@
 
 ## Using the identity on the current site
 
-**AJYAL (أجيال)** is the wider learning community. Use AJYAL for community initiatives such as رجال الفجر (Men of the Dawn), life skills and religious learning. Use **NexTech Academy** for technology education and its **NexTech Juniors** and **NexTech Teens** programs. Direct families asking about the first course to the ages 12–15 offer in [Programs](../programs.html). The broader program descriptions do not establish separate enrolment dates.
+**AJYAL (أجيال)** is the wider learning community. Use AJYAL for community initiatives such as رجال الفجر (Men of the Dawn), life skills and religious learning. Use **NexTech Academy** for technology education and its **NexTech Juniors** and **NexTech Innovators** programs. Direct families asking about the first course to the ages 12–15 offer in [Programs](../programs.html). The broader program descriptions do not establish separate enrolment dates.
 
 | Reader | What they need to know | Example to show |
 |---|---|---|
@@ -171,7 +171,7 @@ If they are not available, use the specifications above and clearly identify any
 
 # 4. BRAND ARCHITECTURE
 
-The current site places NexTech Academy within AJYAL. Juniors and Teens describe two learning paths. NexTech Labs was proposed for workshops, projects and challenges in the original brief. It has no separate offer on the current site. The early working name “NexTech Community” referred to engagement and events. Current public materials use AJYAL for the wider community.
+The current site places NexTech Academy within AJYAL. Juniors and Innovators describe two learning paths. NexTech Labs was proposed for workshops, projects and challenges in the original brief. It has no separate offer on the current site. The early working name “NexTech Community” referred to engagement and events. Current public materials use AJYAL for the wider community.
 ---
 
 # 5. LAUNCH TIMELINE
