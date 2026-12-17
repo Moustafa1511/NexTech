@@ -430,7 +430,7 @@ code { overflow-wrap: anywhere; }
   height: 2px;
   background: currentColor;
 }
-body[data-page]:not([data-page="home"]) .card,
+body[data-page]:not([data-page="home"], [data-page="parents"]) .card,
 .tool-links a {
   border-block-start: 3px solid var(--card-accent, var(--teal-2));
   box-shadow: 0 8px 24px rgba(6, 63, 66, .07);
@@ -534,10 +534,10 @@ th { background: var(--tint-lime); color: var(--teal); font-size: .85rem; letter
 @media (max-width: 560px) { .bar-row { grid-template-columns: 1fr 44px; } .bar-row .progress { grid-column: 1 / -1; order: 3; } }
 .kpi { background: #fff; border-radius: var(--radius-sm); border: 1px solid var(--line); padding: 20px; }
 .kpi b { font-size: 1.5rem; color: var(--teal); display: block; }
-/* Colour-coded top edge on the three promise cards (home) and a little wobble on hover */
-body[data-page="home"] #promise .card { border-block-start: 5px solid var(--lime); }
-body[data-page="home"] #promise .card:nth-child(2) { border-block-start-color: var(--cyan); }
-body[data-page="home"] #promise .card:nth-child(3) { border-block-start-color: var(--violet); }
+/* Colour-coded top edge on home promise and parent cards and a little wobble on hover */
+:is(#promise, [data-page="parents"]) .card { border-block-start: 5px solid var(--lime); }
+:is(#promise, [data-page="parents"]) .card:nth-child(3n + 2) { border-block-start-color: var(--cyan); }
+:is(#promise, [data-page="parents"]) .card:nth-child(3n) { border-block-start-color: var(--violet); }
 @media (hover: hover) { .card:hover .icon { transform: rotate(-8deg) scale(1.1); } }
 
 /* Rainbow edge on the footer, in the four accent colours */
